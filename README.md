@@ -1,6 +1,6 @@
 Arkanoid – SFML
 
-Opis projektu
+Opis projektu:
 Projekt przedstawia klasyczną grę Arkanoid stworzoną w języku C++ z wykorzystaniem biblioteki SFML 3.1.0.
 Celem gry jest niszczenie cegieł za pomocą odbijającej się piłki. Gracz steruje paletką, starając się nie dopuścić do upadku piłki poza dolną krawędź ekranu.
 
